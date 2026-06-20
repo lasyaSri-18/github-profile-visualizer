@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    background:white;
+    width:800px;
+    max-width:100%;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    background:#24292e;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#000;
+}
+
+.profile-card{
+    text-align:center;
+}
+
+.profile-card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+.profile-card h2{
+    margin-bottom:10px;
+}
+
+.profile-card p{
+    margin:8px 0;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:20px 0;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#f4f6f9;
+    padding:15px;
+    width:120px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:5px;
+}
+
+.repo-section{
+    margin-top:25px;
+    text-align:left;
+}
+
+.repo-section h3{
+    margin-bottom:10px;
+}
+
+.repo-section ul{
+    list-style:none;
+}
+
+.repo-section li{
+    margin-bottom:8px;
+}
+
+.repo-section a{
+    text-decoration:none;
+    color:#0366d6;
+}
+
+.repo-section a:hover{
+    text-decoration:underline;
+}
+
+.profile-link{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    font-weight:bold;
+    color:#0366d6;
+}
